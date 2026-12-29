@@ -8,7 +8,7 @@
 <meta name="description" content="شقق عزيزي فلورنس في أم فنين بالشارقة. استوديو من 395,000 درهم، وغرفة وغرفتان وثلاث غرف. الأسعار والموقع والوحدات في صفحة واحدة.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body id="top">
 <header>
@@ -19,10 +19,10 @@
 
 <main>
 <section class="band hero">
-  <img src="img/facade.webp" alt="صورة تصميمية لمبنى شقق عزيزي فلورنس والنافورة" fetchpriority="high">
+  <picture><source media="(max-width:560px)" srcset="img/pool-phone.webp"><img src="img/hero.webp" alt="صورة تصميمية لمباني الشقق حول المسبح" fetchpriority="high"></picture>
   <div>
-    <span class="new">إطلاق جديد</span>
-    <h1>شقق عزيزي فلورنس في الشارقة من 395,000 درهم</h1>
+    <span class="new">إطلاق جديد <b>طلبات EOI مفتوحة الآن</b></span>
+    <h1>شقق عزيزي فلورنس في الشارقة من <mark>395,000 درهم</mark></h1>
     <p>استوديو وشقق بغرفة وغرفتين وثلاث غرف في أم فنين، بوصول مباشر إلى شارع الشيخ محمد بن زايد.</p>
     <a class="urgent" id="urgent" href="#lead-form">عدد محدود من الوحدات، احجز الآن</a>
     <div class="row"><a class="btn call" data-cta="phone" href="#lead-form">اتصل بفريق عزيزي فلورنس</a><a class="btn wa" id="whatsapp-cta-hero" data-cta="whatsapp" href="#lead-form">تواصل عبر واتساب</a></div>
@@ -50,12 +50,12 @@
   <small>أسعار البداية المعلنة من عزيزي للتطوير العقاري. الأسعار والوحدات المتاحة قابلة للتغيير.</small>
   <div class="plan"><div><h3>خطة سداد الشقق</h3><p>اطلب الخطة الحالية ومبلغ الحجز وموعد التسليم كتابةً قبل أن تحجز.</p></div><a class="btn" href="#lead-form">اطلب الخطة</a></div>
   <div class="pics">
-    <img loading="lazy" src="img/street.webp" alt="صورة تصميمية لمباني الشقق من الشارع"><img loading="lazy" src="img/balcony.webp" alt="صورة تصميمية لشرفة شقة وقت الغروب"><img loading="lazy" src="img/hero.webp" alt="صورة تصميمية لمباني الشقق حول المسبح"><img loading="lazy" src="img/entrance.webp" alt="صورة تصميمية لمدخل الشقق مع نافورة">
+    <img loading="lazy" src="img/street.webp" alt="صورة تصميمية لمباني الشقق من الشارع"><img loading="lazy" src="img/balcony.webp" alt="صورة تصميمية لشرفة شقة وقت الغروب"><img loading="lazy" src="img/facade.webp" alt="صورة تصميمية لمبنى شقق عزيزي فلورنس والنافورة"><img loading="lazy" src="img/entrance.webp" alt="صورة تصميمية لمدخل الشقق مع نافورة">
   </div>
 </section>
 
 <section class="band reserve">
-  <div><h2>احجز وحدتك قبل يوم الإطلاق</h2><p>الوحدات محدودة والحجز يتم بطلب إبداء اهتمام (EOI). أخبرنا بالمساحة التي تناسبك، وسيرسل لك فريق عزيزي فلورنس مبلغ الـEOI وشروطه وخطوات الحجز.</p></div>
+  <div><h2>طلبات EOI مفتوحة الآن</h2><p>استقبال طلبات إبداء الاهتمام (EOI) بدأ بالفعل والوحدات محدودة. احجز وحدتك قبل يوم الإطلاق. أخبرنا بالمساحة التي تناسبك، وسيرسل لك فريق عزيزي فلورنس مبلغ الـEOI وشروطه وخطوات الحجز.</p></div>
   <div class="row"><a class="btn" href="#lead-form">سجّل اهتمامك</a><a class="btn call" data-cta="phone" href="#lead-form">اتصل بنا</a><a class="btn wa" data-cta="whatsapp" href="#lead-form">واتساب</a></div>
 </section>
 
@@ -106,7 +106,7 @@
   <button class="x" type="button" aria-label="إغلاق">&times;</button>
   <div class="choose">
     <h2 id="welcome-title">سجّل اهتمامك</h2>
-    <p>عدد محدود من الوحدات والحجز جارٍ الآن. اختر طريقة التواصل مع فريق عزيزي فلورنس.</p>
+    <p><b>طلبات EOI مفتوحة الآن</b> وعدد الوحدات محدود. اختر طريقة التواصل مع فريق عزيزي فلورنس.</p>
     <button class="btn" type="button" id="popup-register" autofocus>سجّل اهتمامك</button>
     <a class="btn wa" id="popup-whatsapp" data-cta="whatsapp" href="#lead-form">واتساب</a>
     <a class="btn call" id="popup-phone" data-cta="phone" href="#lead-form">اتصل بنا</a>
@@ -114,6 +114,6 @@
   </div>
 </dialog>
 
-<script src="app.js?v=3"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
